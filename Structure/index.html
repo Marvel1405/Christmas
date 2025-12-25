@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Merry Christmas</title>
+    <link rel="stylesheet" href="../Style/style.css" />
+    <script src="../Script/script.js"></script>
+  </head>
+  <body>
+    <div class="slider">
+      <div class="slides" id="slides">
+        <!-- Slide 1: Input -->
+        <div class="slide">
+          <h2>🎄 Enter your name to see my magic 😊😊❤️❤️</h2>
+          <input type="text" id="nameInput" placeholder="Enter your name" />
+          <br />
+          <button onclick="goToGreeting()">Continue</button>
+        </div>
+
+        <!-- Slide 2: Greeting -->
+        <div class="slide">
+          <h2>🎅 Christmas Greeting</h2>
+          <div class="message" id="greetingMessage"></div>
+          <br />
+          <button onclick="goBack()">Back</button>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
